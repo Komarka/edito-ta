@@ -1,0 +1,28 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+
+  --color-primary: #6366f1;
+  --bg-app: #18181b;
+  --bg-panel: #27272a;
+  --bg-input: #3f3f46;
+  --bg-hover: #52525b;
+  
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  
+  --border-color: #3f3f46;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
